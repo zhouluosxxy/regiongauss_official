@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Training artefacts
+output/
+data/*
+!data/README.md
+*.pth
+*.ply
+*.zip
+report_*.html
+views_train/
+views_test/
+render/
+gt/
+results.json
+tensorboard_3d/
+screenshots/

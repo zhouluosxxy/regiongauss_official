@@ -1,0 +1,9 @@
+﻿# Python dependencies (CUDA extensions installed separately, see README)
+torch
+torchvision
+numpy
+plyfile
+tqdm
+opencv-python
+scikit-image
+joblib
