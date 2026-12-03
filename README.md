@@ -4,7 +4,7 @@ RegionGaussian is a distractor-free 3D scene reconstruction method built on 3D G
 
 ## Requirements
 
-- Linux or Windows with an NVIDIA GPU (Linux is recommended for building the CUDA extensions)
+- Linux or Windows (Linux is recommended for building the CUDA extensions)
 - NVIDIA GPU and a CUDA toolkit compatible with the installed PyTorch version
 - Conda, Git, and 7-Zip (`7z`) for the Corner example
 
