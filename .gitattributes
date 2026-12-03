@@ -1,9 +1,9 @@
 ﻿# Normalise line endings so the repo does not churn on Windows/Unix checkouts
 * text=auto eol=lf
-
 *.png binary
 *.jpg binary
 *.jpeg binary
 *.ply binary
 *.pth binary
 *.npz binary
+docs/weights/*.pth filter=lfs diff=lfs merge=lfs -text
