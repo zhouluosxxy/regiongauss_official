@@ -2,6 +2,10 @@
 
 RegionGaussian is a distractor-free 3D scene reconstruction method built on 3D Gaussian Splatting. It uses cross-view opacity cues and SAM region labels to reduce the influence of inconsistent content.
 
+## Project page and results
+
+Visit the [RegionGaussian project page](https://zhouluosxxy.github.io/regiongauss_official/) for results on the RobustNeRF and NeRF On-the-go datasets. Each scene card links to its 30k checkpoint for download and a complete report where you can view the training and held-out rendered views.
+
 ## Requirements
 
 - Linux or Windows (Linux is recommended for building the CUDA extensions)
